@@ -1,0 +1,101 @@
+﻿Lang,User Context,True Response,Model 1 (LSTM),Model 2 (Transformer),Model 3 (mT5+LoRA)
+ar,لقد كنت مع صاحب العمل لمدة 8 سنوات. إنهم يمرون بوقت عصيب الآن، وأنا أحاول أن أبذل قصارى جهدي على الرغم من أن العمل كان محموما حقا,هل سيغلقون؟,هذا،! هل أن؟,هذا رائع! ما هو الخطأ؟,هذا رائع. هل يمكن أن تكون على ذلك؟
+ar,عندما كنت بالخارج رأيت قطة سوداء تعبر الشارع. أنا مؤمن بالخرافات وأخشى الآن أن يحدث لي شيء سيء.,أنا أؤمن بذلك أيضا.,هذا،! هل أن؟,هذا رائع، أنا متأكد من أنك ستستمتع به.,هذا يبدو رائعا.
+ar,لن أخبر أحدا.,كم عمر ابنك الآن؟,"I, I..",أوه، واو! هل كان هناك أي شيء؟,هذا رائع.
+ar,قالت أمي إنها ستذهب إلى الطبيب في المرة القادمة التي بدأت تشعر فيها بخفقان قلب غريب مرة أخرى. أنا على بعد ألف ميل منها، لذا لا يمكنني إجبارها على المغادرة. لكنني قلق عليها، لأنها كانت تتجنب الطبيب دائما، وكانت دائما في حالة صحية سيئة. أتمنى أن تفعل الشيء الصحيح,آمل ذلك أيضا. يمكن أن تكون أمراض القلب مخيفة! هل لديك أي شخص أقرب إليها يمكنه تسجيل الوصول؟,هذا،! هل أن؟,هذا رائع، أنا متأكد من أنك ستستمتع به.,أوه، هذا يبدو رائعا.
+ar,يمكن لبعض الناس أن يقتلوا فقط بسبب الجشع,كان لدي وضع مماثل مع صديقي العام الماضي,هذا،! هل أن؟,هذا رائع. هل كان هناك أي شيء آخر؟,هذا رائع. هل يحدث؟
+ar,نعم، لقد استمتعت بموسيقاها على مر السنين وأحب حضور حفلاتها أيضا عندما أستطيع ذلك.,يجب أن يكون هذا مثيرا، آمل أن تكون التذاكر غير باهظة الثمن.,هذا،، هل أن؟,هذا رائع. هل كانت هناك أي شيء؟,هذا رائع. هل يبدو رائعا؟
+ar,قررت والدة صديقي العودة إلى المدرسة في سن الخمسين.,أوه رائع! لم يفت الاوان بعد.,هذا،! هل أن؟,هذا رائع، هل كان هناك أي شيء؟,هذا رائع. هل يبدو رائعة؟
+ar,مثل الوقوف في كل مكان,أوه إنهم في فقاعتك. تلك الرائحة الكريهة، بعض الناس غريبون من هذا القبيل، لا توجد ثقوب.,"I, I..",هذا رائع.,هذا رائع.
+ar,نعم. كنت الشخصية الرئيسية.,أوه، هذا مثير للإعجاب ولكني لا ألومك على نسيان الخطوط في ذلك الوقت حيث ربما كان هناك أطنان.,"I, I..",هذا رائع! أنا متأكد من أنك ستستمتع به.,هذا رائع.
+ar,أعيش في المنزل بمفردي مع قطتي، لكن كان عليها أن تغادر المنزل لمدة أسبوع عندما كنا نقوم ببعض أعمال البناء.,أوه، هل كانت متوترة؟,هذا،! هل أن؟,هذا رائع، هل كان هناك أي شيء آخر؟,هذا رائع. هل يمكن أن تكون في منزل؟
+ar,أقامت عائلتي حفلة عيد ميلاد من أجلي العام الماضي وهم عادة ما ينسون كل شيء عنها، ولم أصدق أنه فاجأني حقا.,واو هذا جميل جدا!!! أحب أنهم لم ينسوك!,هذا،! هل أن؟,هذا رائع! هل كان هناك أي شيء آخر؟,أوه، هذا رائع.
+ar,نعم، أعتقد أنني سأضطر إلى الاستعداد أكثر الليلة,حظا سعيدا، الكثير من القهوة!,هذا،، هل أن؟,نعم، هذا ليس جيدا.,هذا رائع. هل يمكن أن تكون في ذلك؟
+ar,"لقد شاهدت للتو أول خريج من المدرسة الثانوية "".",مبروك لابنك / ابنتك! يكبرون بسرعة,"I, I..",هذا رائع. هل أنت ذاهب إلى المنزل؟,هذا رائع.
+ar,أنا سعيد جدا لأن لدي مثل هؤلاء الأطفال الموهوبين.,من الرائع سماع ذلك. يجب أن تكون فخورا بهم.,هذا،، هل أن؟,هذا رائع! ما هو الخطأ؟,هذا رائع جدا.
+ar,نعم. ولد وترعرع.,جميل، هل تلعب كرة القدم أيضا؟,"I, I..",هذا رائع، هل كان هناك أي شيء آخر؟,هذا رائع.
+ar,كنت أبدأ سنتي الأخيرة، لذلك أعتقد أن ذلك كان,أراهن أنك كنت سعيدا جدا! هذا رائع جدا!,هذا،! هل أن؟,هذا رائع. أتمنى أن تكون فخورا جدا.,أوه، هذا رائع.
+ar,نعم ولكن رئيسي المباشر لا يرى الأشياء كما أفعل:(,هل حاولت التحدث معه؟,هذا،! هل أن؟,هذا رائع، أنا متأكد من أنك ستستمتع به.,أوه، هذا رائع.
+ar,لا. لقد ذهبوا هادئين جدا.,آمل ألا ينتهي بك الأمر في المحكمة.,"I, I..",هذا رائع,هذا رائع.
+ar,أشعر بالثقة حيال ذلك. لم نلتقي شخصيا بعد، لكنها قادمة لزيارتي في نيجيريا توم,حسنا. حسنا، هذا مختلف قليلا، لكن حظا سعيدا!,هذا،! هل أن؟,هذا رائع! هل كان هناك أي شيء آخر؟,هذا رائع. هل يمكن أن تكون على ذلك؟
+ar,ذهبت إلى مباراة كرة قدم في ذلك اليوم واستمتعت!,هل لديك بعض الطعام الجيد؟,هذا،! هل أن؟,هذا رائع! هل كان هناك أي شيء؟,هذا رائع!
+ar,درست لمدة أربع سنوات في الجامعة.,رائع، ماذا درست؟,هذا،! هل أن؟,هذا رائع، هل كان هناك أي شيء؟,هذا رائع.
+ar,أكلت بيتزا كاملة,أوه نعم، هذا يبدو جيدا حقا.,"I, I..",هذا رائع! هل كنت في أي شيء؟,هذا رائع!
+ar,ذات مرة كنت خائفة بعض الشيء من أنني سأموت منذ أن كنت في مقعد الراكب مع شخص كان يقود السيارة مرتفعا جدا. لم أكن أعرف الكثير عن المخدرات في ذلك الوقت.,أنا سعيد لأنك جعلته على قيد الحياة. أتساءل ما هي الأدوية التي كانوا يتناولونها. بعض الأدوية تجعلك أكثر حذرا.,هذا،! هل أن؟,هذا رائع، أنا متأكد من أنك ستستمتع به.,أوه، هذا رائع. هل يمكن أن تكون على ذلك؟
+ar,إنها جيدة. أنا محظوظ لوجوده أيضا.,نعم أنت كذلك، أنا آسف لسماع خبر خسارتك لهم.,هذا،! هل أن؟,هذا رائع. هل كانت هناك أي شيء آخر؟,هذا رائع.
+ar,أختي تركت كلبي ينفد من الباب وهي لا تنتبه!,اللعنة.. هل عاد كلبك؟,هذا،! هل أن؟,أوه، واو، هذا رائع! هل كان هناك أي شيء من هذا القبيل؟,هذا رائع!
+ar,يا رجل، أعز أصدقائي حصل للتو على سيارة لامبورغيني! أنا حسود جدا منها. لطالما أردت واحدة.,إنها تتأرجح بقوة، أنا متأكد من أن لعبتها الجديدة ستكون بمثابة دافع لك.,هذا،، هل أن؟,هذا رائع! ما هو الخطأ؟,أوه، هذا رائع.
+ar,أحب دائما أن أكون جاهزا قبل الذهاب في رحلة.,إنها فكرةجيدة. هناك الكثير من التحضير لرحلة جيدة.,هذا،! هل أن؟,هذا رائع. هل كان هناك أي شيء؟,هذا رائع.
+ar,لقد تقدمت أنا وزوجتي للتو بعرض على منزل نريده حقا! نحن متفائلون إلى حد ما أننا سنحصل عليه!,حظا سعيدا! وآمل أن سارت الامور بشكل جيد بالنسبة لك:),هذا،! هل أن؟,هذا رائع، أنا متأكد من أنك ستستمتع به.,هذا رائع!
+ar,هذا هو الجزء الصعب، لا أعرف حقا. ليس لدي تعليم جامعي جيد أو أي شيء، وقيادة الشاحنات تدفع جيدا، إنها ليست صحية لنمط حياتي الحالي. يقوم ابن عمي بالتدفئة والتبريد وعرض مساعدتي هناك، لذلك أعتقد أنني سأتولى أمره.,هذه وظيفة مطلوبة بالتأكيد. يمكنك أيضا محاولة الحصول على شهادة في البرمجة - وعادة ما يستغرق الأمر عاما فقط؟ أشياء كثيرة يمكنك القيام بها. انظر أيضا إلى البيع عبر الإنترنت. إنه عمل رائع إذا بقيت على رأسه يوميا:),هذا،! هل أن؟,نعم، هذا ليس جيدا.,هذا رائع.
+ar,عالية الأجر!,وظائف المحاسبة عادة ما تكون مدفوعة الأجر.,"I, I..",هذا رائع، هل كان هناك أي شيء؟,هذا رائع!
+ar,لقد كان من الصعب إثبات نفسي هناك، لكنني أعتقد أنني بدأت أخيرا أشعر بالراحة هنا.,استمر في فعل ما تفعله! أعتقد أنك ستستمر في صعود سلم الشركة في أي وقت من الأوقات,هذا،، هل أن؟,هذا رائع، أنا متأكد من أنك ستستمتع به.,أوه، هذا رائع. هل يبدو رائعا؟
+ar,أتذكر الأيام التي كان فيها الغاز دولارا للغالون.,أعتقد أنني صغير جدا على ذلك ولكن الرجل لن يكون لطيفا اليوم؟,"I, I..",هذا رائع، هل كان هناك أي شيء؟,هذا رائع.
+ar,لقد خسرت الكثير من المال في الكازينو,قم بالمقامرة باعتدال، كم خسرت؟ يكفي لإثارة الجنون بعل؟,هذا،، هل أن؟,هذا رائع. هل كان هناك أي شيء آخر؟,هذا رائع.
+ar,هل سبق لك أن تم فرض رسوم زائدة عليك مقابل شيء قيل لك إنه سعر محدد واحد فقط؟,نعم، مزود الإنترنت الخاص بي مشهور بذلك,هذا،! هل أن؟,هذا رائع. أنا متأكد من أنك ستستمتع به.,هذا رائع. هل يمكن أن يكون هناك؟
+ar,لقد خدعتني، أنا حزين جدا بسبب ذلك,هذا فظيع. كيف عرفت؟,هذا،! هل أن؟,هذا رائع! هل كانت هناك أي شيء آخر؟,هذا رائع جدا.
+ar,أحاول، بعض الناس موهوبون فقط,نعم، أنا أوافق. يبدو أحيانا أن الناس مباركين تماما.,هذا،، هل أن؟,نعم، هذا ليس جيدا.,هذا رائع.
+ar,لا اعرف ايضا. أعاني من صداع في معظم الأوقات.,دانغ أن تمتص.. آمل أن تدفع جيدا,هذا،! هل أن؟,نعم، هذا ليس جيدا.,هذا يبدو رائعا.
+ar,لقد اشتريت أرقى فستان أحمر قصير بدون حمالات الأسبوع الماضي، وأشعر بالروعة وأنا أتجول فيه,ذلك رائع! من أين حصلت عليها؟,هذا،! هل أن؟,هذا رائع. هل كانت هناك أي شيء؟,أوه، هذا رائع.
+ar,لدي ابني الأول في غضون شهرين.,هذا رائع. لدي ابنتان 10 و 13. أتمنى لك الأفضل.,"I, I..",أوه، واو، هل كان هناك أي شيء؟,هذا رائع.
+ar,لا، إنهم يعملون في الحي. أنا سعيد لأن لدي لوازم الإعصار القديمة والبطاريات وما إلى ذلك لم أستطع رؤية أي شيء.,كم من الوقت سيستغرق العمل؟ آمل ألا تحصل على أي انقطاع غريب للتيار الكهربائي.,هذا،، هل أن؟,هذا رائع. هل كان هناك أي شيء آخر؟,هذا رائع. هل يمكن أن تكون في ذلك؟
+ar,أفتقد كلبي اللذين يعيشان مع والدي,awwww.. من الصعب ترك الحيوانات الأليفة الأسرة مدى الحياة,هذا،! هل أن؟,هذا رائع. هل كان هناك أي شيء؟,هذا رائع. هل يمكن أن تكون في ذلك؟
+ar,أجعله يقوم بواجبه كل ليلة وأتأكد من أنه يدرس.,هذه هي الطريقة للقيام بذلك بوضوح.,هذا،! هل أن؟,هذا رائع! هل كان هناك أي شيء؟,هذا رائع. هل يحدث؟
+ar,شعور جيد يا رجل,أنا متأكد من ذلك,"I, I..",هذا رائع.,هذا رائع.
+ar,نعم، إنها ممتعة حتى عندما تكون حمقاء لول. إنه جاك راسل الصغير لذا لديه طاقة كبيرة,هذا يبدو وكأنه طريقة جيدة للحصول على المتعة وممارسة بعض التمارين!,هذا،، هل أن؟,نعم، هذا ليس جيدا.,هذا رائع. هل يمكن أن تكون ممتعة؟
+ar,شكر. آمل أن يأتي شيء آخر قريبا.,فقط كن إيجابيا وكن دائما شاكرا.,"I, I..",نعم، أنا متأكد من أنك ستستمتع به,هذا رائع.
+ar,نعم تمتص,حسنا، أتمنى أن تكون قادرا على الحصول على بعض أجر العمل الإضافي.,"I, I..",هذا رائع، أنا متأكد من أنك ستستمتع به.,هذا رائع!
+ar,أحاول بأفضل ما أستطيع!,حسنا، أنا متأكد من أنك تستحق ذلك. فقط اعتني به.,هذا،! هل أن؟,هذا رائع، أنا متأكد من أنك ستستمتع به.,هذا رائع!
+ar,حسنا، انتهى بي الأمر مع صديقتي على الأريكة عندما اعتقدت أن الجميع في غرفة الطعام.,لقد كان الأمر مثيرا لأنني أنام!,هذا،، هل أن؟,هذا رائع! هل كانت هناك أي شيء آخر؟,هذا رائع. هل يبدو رائعا؟
+ar,كنت أعلم أنني سأحصل على الترقية.,مبروك! العمل الجاد حقا يؤتي ثماره.,هذا،! هل أن؟,هذا رائع! هل كان هناك أي شيء؟,هذا رائع. هل يمكن أن تكون على ذلك؟
+ar,نهاية الأسبوع المقبل في الواقع. هناك اثنان من الكتاب الجيدين حقا يدخلونها أيضا.,ما هي الجائزة الكبرى؟,هذا،! هل أن؟,هذا رائع، أنا متأكد من أنك ستستمتع به.,هذا يبدو رائعا.
+en,Like what?,"Oh, he wanted to know what time I got up this morning and if I bad a bath or a shower you know, things like that.","I, I..",I ’ m afraid I ’ m afraid I ’ m going to go to the same way.,I'm going to get a few words.
+en,"I don't, but I couldn't find anything to eat in the refrigerator.",Nonsense. There's lots of food in the refrigerator... What's behind your back?,"I, I..",What do you think about that?,I'm going to eat in the refrigerator.
+en,Let ’ s go to Chicago. We can have lunch in Chinatown. Then we can go to a ball game at Wrigley Field!,You have such good ideas!,"I, I..","I ’ m sorry, but I ’ m going to go to the same way.",I'm going to get a game.
+en,I'll give you a blood test. Would you roll up your sleeve? Just as I thought. You're anemic. You'd better pay more attention to your diet. Eat plenty of fresh fruit and vegetables and food high in protein. And don't stay up late working. Try to get more rest.,Thank you.,"I, I..","I ’ m sorry, but I ’ m going to go to the first.","Yes, I'm going to get a few minutes."
+en,Good. How about the table set?,"Oh, it looks well. I like it very much.","I, I..",I'm afraid I'm going to go to the first.,I'm going to get a table.
+en,Good afternoon. British Airline. Is there any thing I can do for you?,Can I make a reservation for flight FW58 to San Marino?,"I, I..","I'm sorry, I'm not sure that I'm not to go to the first.",I'm going to go to the airport.
+en,Does the room have an Internet connection?,"Yes, all our rooms have complimentary wireless Internet.","I, I..",I'm afraid I'm going to go to the first.,I'm going to get a few minutes.
+en,Don't make such a fuss. I'm sure you will like today's programme.,What's on today?,"I, I..","I ’ m sorry, but I ’ m going to go to the same way.",I'm sure.
+en,Thank you.,I am sorry to have kept you waiting. Mr. Johns needs a telephone call from you.,"I, I..","I'm sorry, but I'm afraid I'll have to go to the next time.",I'm happy.
+en,let's see how much the bill is.,don't worry about it. Tonight is my treat.,"I, I..",I'm afraid I'm going to go to the first.,I'm going to get a bill.
+en,I would prefer the first one.,Sure. We have a one-day trip along the river. It's quite beautiful.,"I, I..",I'm afraid I'll have a good idea.,I'm going to choose the first one.
+en,"Pleased to meet you too, Ms. Pewless. I travel a lot every year on business, but this is my first visit to your country. I must say I have been much impressed by your friendly people.","Thank you for saying so. Have you seen the exhibition halls? On display are most of our products, such as silk, woolen knitwear, cotton piece goods, and garments.","I, I..","I ’ m sorry, but I ’ m going to go to the same way to the same way.",I'm very happy.
+en,I've never gotten one. Have you?,I got a ticket yesterday.,"I, I..",I'm afraid I'm not.,I'm happy.
+en,Have you ever listened to AM radio? It's quite a different experience than the traditional news stations on TV and FM radio.,I don't remember the last time I listened to AM radio.,"I, I..",I ’ m afraid I ’ Ve been a good idea of that.,It's a very good experience.
+en,"No, thanks. I will call back later.",That ’ s fine. Please call again later.,"I, I..",What do you want to do you?,I'm going to call you.
+en,How long will you stay in New York?,Just tor three days. I won't need these luggages. CouId I put them here?,"I, I..",I'm afraid I'll have to go to the first.,I'm going to go to the city.
+en,But I haven't used exercising equipment before. Can you tell us some more details?,"Certainly. We have here the race apparatus, stationary bike, muscle builder set, chest expander, bar bell, dumb bell and so on.","I, I..",I'm afraid I'm not sure. I'm not sure that I'm not sure that I'm not surely.,I'm going to get a lot of exercises.
+en,And here's mine.,It's nice to finally meet you.,"I, I..",What do you think about it?,"Yes, I'm very happy."
+en,I read that he trained so much that he used to dream about jumping hurdles.,I can think of better things to dream about...,"I, I..",What about the best?,I'm going to get a few minutes.
+en,"Yes, you look very nice.",How much is it?,"I, I..","I'm sorry, but I'm not sure.","Yes, I'm very happy."
+en,"Come on, you are left behind!","Wow, I can't catch my breath. You are running too fast, honey.","I, I..","I'm sorry, I'm not sure. I'm going to go to the first.",I'm going to get a few minutes.
+en,What did you find out when you did the inspection of my new home?,There were no major problems. One leaky pipe under the sink and two broken roof tiles was all that I found.,"I, I..","I know, but I had a little bit more than a lot of money.",I'm going to get a new home.
+en,"Very good, need I help you?","No, don't need, I can do myself.","I, I..","I'm afraid I'll have a little longer, but I'm going to do for a lot of money.",I'm very good.
+en,I also heard that Tom Cruise and Katie Holmes made an appearance at the Oscars.,did either one of them win an Oscar this year?,"I, I..","I ’ m sorry, but I ’ m going to go to the same way.",I'm going to celebrate a few years.
+en,Good morning. I ’ m from the New York book review. Could I ask you some questions about your latest book?,Sure. Take a seat... what would you like to know?,"I, I..","I ’ m sorry, but I ’ m going to go to the first.",I'm going to get a book.
+en,We have many kinds of different purpose. I wonder whom you are buying for?,My son. He is two years old.,"I, I..","I'm sorry, I'm going to the first time.",I'm going to buy a lot of money.
+en,"Yes, I have designed some programs for the network with Visual C + + and I have passed the test for programmers - MUSE.",Have you got anything to ask me?,"I, I..","I'm sorry, but I'm going to go to the other people.",I'm going to get a program.
+en,I like board games. I like chinese chess and draughts.,"I ’ Ve never played Chinese chess before, but I ’ Ve seen old men playing it in the street. It looks complicated.","I, I..",I have a good idea.,I like a few games.
+en,"Yes, I'm in a bit of a rush. Could I have a piece of apple pie please?",Certainly. Would you like it with ice cream?,"I, I..","I'm sorry, but I'm not sure. I'm not sure you can't have a lot of money.",I'm going to get a piece of apple.
+en,What if I need a roommate?,There are websites that can hook you up with a roommate.,"I, I..","I'm sorry, but I'm not sure you can't have a good idea.",I'm a roommate.
+en,"I guess you're right. More often than not, people go there only for convenience. The foods may taste good, but generally speaking, they are high in calories, salt and fat.","Yes. I am wondering that you must believe fast food is our lifestyle, don't you?","I, I..",I ’ m sorry. I ’ Ve been to go to the same way.,I'm sure.
+en,Well done! I hope I can sing as well as you one day.,Thank you. I'm sure you will.,"I, I..",What do you want?,I'm happy.
+en,I think there ’ s a Western on.,Do you mind if we watch it. I ’ d really like to see it.,"I, I..",I ’ m sorry. I ’ m going to go to the same.,I ’ s a very expensive.
+en,It's quite famous but don't you think it looks a bit old-fashioned?,"You're right, but when it was built in 1930 it was a marvel of technology and engineering.","I, I..",I ’ m afraid I ’ m afraid I ’ m going to go to the same way.,"Yes, I'm a very nice."
+en,I called HP about my computer.,What did they say?,"I, I..","I'm sorry, but I'm going to go to the first time to the first time.",I'm looking for a computer.
+en,"She ’ s in the garden, Jane.",What ’ s she doing?,"I, I..","I ’ m sorry, but I ’ m going to go to the same way.",I ’ s in the garden.
+en,"Hello, I scheduled an appointment with Dr. Smith, and I can ’ t make it on that day.",What day was your appointment on?,"I, I..","I ’ m sorry, I ’ m going to have a good idea.",I'm going to get a few minutes.
+en,Thank you very much!,You are welcome! Have a nice flight.,"I, I..",What do you want to do?,I'm very happy.
+en,You will need to pay late fees on these books.,How much are the late fees?,"I, I..",I ’ m sorry.,I'm going to pay a lot of money.
+en,"Oh, yes. My wife bought it for me yesterday. Hmm, you look nice in that yellow dress. Yellow suits you really well.",Maybe. Several people have suggested that I get more yellow clothes. They say the color suits me because I have a fair complexion.,"I, I..","I ’ m sorry, but I ’ m going to go to the office.","Yes, I'm very happy."
+en,"It's just a system like ours, with a star and a number of planets going around it.",Is this good news or bad news?,"I, I..",I'm afraid I can't have a good idea of the same.,I'm looking for a new planet.
+en,"no, but I heard about that Angelina Jolie and Brad Pitt didn't attend.","yes, that was surprising. I heard that they got into a fight and then decided not to go.","I, I..","I ’ m sorry, but I ’ m going to go to the same way.",I'm going to get a few minutes.
+en,"You look upset, anything wrong?",I'm going to quit the job.,"I, I..",I'm afraid I can't.,I'm going to get a few minutes.
+en,How do you think they could be ended?,I don't think that there is any easy way. The United Nations could send peacekeepers into the country. At least then the warring parties could be forced to negotiate.,"I, I..",I'm afraid I can't. I'm not sure that I'm not sure to go to the same.,I'm going to get a few minutes.
+en,How are you?,I ’ m doing well.,"I, I..",I'm afraid I'm going to go to the first.,I'm very happy.
+en,Which anti-virus program would you recommend?,Have you tried this one? It ’ s very good and you can download it for free on the internet. You can also download updates for free.,"I, I..","I ’ m sorry, but I ’ m going to go to the same.",I'm going to get a virus.
+en,"Room service, is there anything I can do for you?","Yes, I am afraid there are not enough outlets.","I, I..",I'm afraid I'm going to go to the first.,I'm going to get a few minutes.
+en,"Yes, we accept Visa and MasterCard.","OK, here you are.","I, I..","I'm sorry, I'm sorry to have a good idea.","Yes, I'm very happy."
+en,Excuse me. Do you know where the Admiral Hotel is?,"That's over on Callaway Street, isn't it?","I, I..","I ’ m sorry, but I ’ m going to go to the next time.",I'm very happy.
+en,Could I have some fruit?,"Of course. Wait for a moment, please.","I, I..",I'm afraid I'll have a good idea.,I'm going to get a fruit.

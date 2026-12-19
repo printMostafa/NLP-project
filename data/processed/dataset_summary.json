@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "min_words": 2,
+  "max_words": 50,
+  "splits": {
+    "train": {
+      "total": 16000,
+      "by_lang": {
+        "ar": 8000,
+        "en": 8000
+      }
+    },
+    "val": {
+      "total": 2000,
+      "by_lang": {
+        "ar": 1000,
+        "en": 1000
+      }
+    },
+    "test": {
+      "total": 2000,
+      "by_lang": {
+        "ar": 1000,
+        "en": 1000
+      }
+    }
+  }
+}
